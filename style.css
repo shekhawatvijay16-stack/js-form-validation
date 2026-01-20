@@ -1,0 +1,9 @@
+body {
+    background: linear-gradient(to right, #667eea, #764ba2);
+}
+
+.card {
+    max-width: 450px;
+    margin: auto;
+    border-radius: 15px;
+}
